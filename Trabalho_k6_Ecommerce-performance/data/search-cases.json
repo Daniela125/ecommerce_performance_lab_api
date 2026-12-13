@@ -1,0 +1,8 @@
+[
+  { "q": "Notebook", "minPrice": 0, "maxPrice": 10000 },
+  { "q": "Smartphone", "minPrice": 0, "maxPrice": 10000 },
+  { "q": "Headphone", "minPrice": 0, "maxPrice": 10000 },
+  { "q": "Monitor", "minPrice": 0, "maxPrice": 10000 },
+  { "q": "Running Shoes", "minPrice": 0, "maxPrice": 10000 },
+  { "q": "JavaScript", "minPrice": 0, "maxPrice": 10000 }
+]

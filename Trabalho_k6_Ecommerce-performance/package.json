@@ -1,0 +1,9 @@
+{
+  "name": "k6-ecommerce-performance-tests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:closed": "k6 run tests/closed-model.js",
+    "test:open": "k6 run tests/open-model.js"
+  }
+}
